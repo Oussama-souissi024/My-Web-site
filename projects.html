@@ -1,169 +1,577 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Web Site</title>
+    <title>Projets — Oussama Souissi | Portfolio GitHub &amp; LinkedIn</title>
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/timeline.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body style="text-align: center;">
-    <div>
+<body>
+    <header class="navbar">
         <ul class="ul-menu">
-            <li class="li-menu"><a class="a-menu" href="index.html">CV</a></li>
-            <li class="li-menu"><a class="a-menu" href="projects.html">Projects</a></li>
-            <p class="title-menu">Oussama Souissi</p>
+            <div class="nav-links">
+                <li class="li-menu"><a class="a-menu" href="index.html">CV &amp; Profil</a></li>
+                <li class="li-menu"><a class="a-menu active" href="projects.html">Projets</a></li>
+                <li class="li-menu"><a class="a-menu" target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024">GitHub (34 repos)</a></li>
+                <li class="li-menu"><a class="a-menu" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/oussama-souissi-289844ba/">LinkedIn</a></li>
+            </div>
+            <p class="title-menu">Oussama Souissi <span>Portfolio</span></p>
         </ul>
-    </div>
-    <h1>Projects</h1>
-    <div class="projects-container"> 
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/projet-extensions-api-client">
-                <img src="./images/Api-Client.png" alt="projet-extensions-api-client" />
-            </a>
-            <p>
-                Projet-extensions-api-client
-                <a target="_blank" href="https://github.com/Oussama-souissi024/projet-extensions-api-client"> => </a>
-            </p>
+    </header>
+
+    <main class="page-wrapper">
+        <h1 class="section-heading">Projets &amp; Réalisations</h1>
+        <p class="section-subtitle">Produits en production (HOIntelligence), projets industriels &amp; PFE, formations .NET, microservices et fondamentaux</p>
+
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets par catégorie">
+            <button class="filter-btn active" data-filter="all">Tous (23)</button>
+            <button class="filter-btn" data-filter="production">Production &amp; IA</button>
+            <button class="filter-btn" data-filter="dotnet-arch">.NET &amp; Microservices</button>
+            <button class="filter-btn" data-filter="fullstack-data">Full-Stack, Desktop &amp; Data</button>
+            <button class="filter-btn" data-filter="formation">Formation &amp; PFE</button>
+            <button class="filter-btn" data-filter="fundamentals">Fondamentaux C# / C++</button>
         </div>
-          <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Formation-Dot-Net-Ecommerce">
-                <img src="./images/Formation.JPG" alt="Formation-Dot-Net-Ecommerce" />
-            </a>
-            <p>
-                Formation-Dot-Net-Ecommerce – Application E-commerce avec ASP.NET Core
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Formation-Dot-Net-Ecommerce"> => </a>
-            </p>
+
+        <div class="projects-container">
+            <!-- 1. Makelty -->
+            <article class="project" data-category="production fullstack-data">
+                <div class="project-banner banner-ai">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Makelty (HOIntelligence)</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Makelty — Nutrition &amp; IA</h2>
+                        <span class="project-badge prod">Production</span>
+                    </div>
+                    <p class="project-desc">Écosystème HealthTech/FoodTech (Pré-Label Startup Tunisia) : application mobile React Native (ex-<em>Lift &amp; Eat</em>) et dashboard web Next.js en monorepo TypeScript, 2 agents IA RAG &amp; +500 plats tunisiens.</p>
+                    <div class="project-tags">
+                        <span>React Native</span><span>Next.js</span><span>TypeScript</span><span>RAG / IA</span><span>Clerk</span><span>Zod</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://makelty.tn/"><i class="fa-solid fa-globe"></i> Site</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://dashboard.makelty.tn/"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat&hl=en"><i class="fa-brands fa-google-play"></i> App</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Makelty-architecture-case-study"><i class="fa-brands fa-github"></i> Case Study</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. TNFood -->
+            <article class="project" data-category="production fullstack-data">
+                <div class="project-banner banner-ai">
+                    <i class="fa-solid fa-store"></i>
+                    <span>TNFood — SaaS Restauration</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">TNFood (HOIntelligence)</h2>
+                        <span class="project-badge prod">Production</span>
+                    </div>
+                    <p class="project-desc">Plateforme SaaS multitenant Next.js / NestJS / PostgreSQL (Row-Level Security sur Supabase) et React Native pour la restauration en Tunisie, adoptée en production par Puzzle Restaurant.</p>
+                    <div class="project-tags">
+                        <span>Next.js</span><span>NestJS</span><span>PostgreSQL RLS</span><span>Supabase</span><span>Stripe</span><span>Docker</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://tnfood.tn/"><i class="fa-solid fa-globe"></i> Site</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://tnfood.tn/puzzle"><i class="fa-solid fa-utensils"></i> Puzzle</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Tnfood-architecture-case-study"><i class="fa-brands fa-github"></i> Case Study</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. LeoniRFID -->
+            <article class="project" data-category="production formation">
+                <div class="project-banner banner-industrial">
+                    <i class="fa-solid fa-industry"></i>
+                    <span>LEONI RFID — Production</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">LeoniRFID &amp; Scan V2</h2>
+                        <span class="project-badge prod">Production PFE</span>
+                    </div>
+                    <p class="project-desc">Encadrement PFE déployé en production chez LEONI Wiring Systems (Sousse) : application .NET MAUI 9 avec scan RFID UHF sur terminaux durcis Zebra MC3300x, Supabase, RBAC et rapports Excel.</p>
+                    <div class="project-tags">
+                        <span>.NET MAUI 9</span><span>C#</span><span>Zebra DataWedge</span><span>RFID UHF</span><span>Supabase</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/LeoniRFID"><i class="fa-brands fa-github"></i> LeoniRFID</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Leoni-Rfid-Scan-V2"><i class="fa-brands fa-github"></i> Scan V2</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Association Coranique Aicha -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-banner banner-desktop">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span>Association Coranique Aicha</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Gestion Desktop Offline-First</h2>
+                        <span class="project-badge">Bénévolat</span>
+                    </div>
+                    <p class="project-desc">Système de gestion de bureau développé avec Hamdi Jouini : backend haute performance en Rust (Tauri v2), interface React / TypeScript / Tailwind / Shadcn UI et base SQLite locale Offline-first.</p>
+                    <div class="project-tags">
+                        <span>Rust</span><span>Tauri v2</span><span>React</span><span>TypeScript</span><span>SQLite</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/oussama-souissi-289844ba/details/projects/"><i class="fa-brands fa-linkedin"></i> Détails LinkedIn</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. Formation-Ecommerce -->
+            <article class="project" data-category="formation dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Formation-Ecommerce">
+                        <img src="./images/Formation.JPG" alt="Formation-Ecommerce ASP.NET Core">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Formation E-Commerce (.NET 8)</h2>
+                        <span class="project-badge">Formation</span>
+                    </div>
+                    <p class="project-desc">Projet principal de formation Full-Stack ASP.NET Core 8 MVC : Clean Architecture, EF Core, Identity, Stripe, AutoMapper, 55 tests xUnit (unitaires &amp; intégration), Docker et CI/CD Azure.</p>
+                    <div class="project-tags">
+                        <span>.NET 8</span><span>ASP.NET MVC</span><span>Clean Architecture</span><span>xUnit</span><span>Docker</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Formation-Ecommerce"><i class="fa-brands fa-github"></i> Repo principal</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/PrsentationProjetFormation"><i class="fa-solid fa-chalkboard-user"></i> Présentation</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. Projet-Extensions-Formation-Ecommerce-Api-Client -->
+            <article class="project" data-category="formation dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Projet-Extensions-Formation-Ecommerce-Api-Client">
+                        <img src="./images/Api-Client.png" alt="Extension API Client Formation E-commerce">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Extension API &amp; Client MVC</h2>
+                        <span class="project-badge">Formation</span>
+                    </div>
+                    <p class="project-desc">Refactorisation d'un monolithe ASP.NET Core MVC vers une architecture découplée en 2 applications : Backend Web API sécurisé par JWT et client MVC consommateur.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET Web API</span><span>JWT</span><span>Swagger</span><span>Client MVC</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Projet-Extensions-Formation-Ecommerce-Api-Client"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 7. Tunisia Nutrition Dashboard -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-banner">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Tunisia Nutrition Dashboard</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Tunisia Nutritionist Analytics</h2>
+                        <span class="project-badge">Data &amp; Web</span>
+                    </div>
+                    <p class="project-desc">Outil complet de scraping automatisé (Puppeteer), stockage &amp; déduplication PostgreSQL, analyse de sentiment et visualisation interactive sous Next.js 15 / TypeScript / Recharts.</p>
+                    <div class="project-tags">
+                        <span>Next.js 15</span><span>TypeScript</span><span>Puppeteer</span><span>PostgreSQL</span><span>Shadcn UI</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/tunisia-nutrition-dashboard"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 8. CV Interactif -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-banner banner-desktop">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>CV Interactif &amp; Imprimable A4</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">CV Full-Stack Software Engineer</h2>
+                        <span class="project-badge">Web UI</span>
+                    </div>
+                    <p class="project-desc">CV web single-page moderne en HTML5 &amp; CSS3 (Grid, Flexbox, variables CSS) spécialement optimisé pour l'export et l'impression physique sur une page A4.</p>
+                    <div class="project-tags">
+                        <span>HTML5</span><span>CSS3</span><span>Print A4</span><span>Responsive</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/CV-Souissi-Oussama-Full-Stack-Software-Engineer"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 9. ShopMaster Microservices -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ShopMaster-Microservices">
+                        <img src="./images/ShopMaster.PNG" alt="ShopMaster Microservices">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">ShopMaster Microservices</h2>
+                        <span class="project-badge">Microservices</span>
+                    </div>
+                    <p class="project-desc">Application e-commerce modulaire en microservices .NET 8 : ProductAPI, CouponAPI, AuthAPI, OrderAPI, EmailAPI, RewardAPI, Gateway, Azure Service Bus et paiements Stripe.</p>
+                    <div class="project-tags">
+                        <span>.NET 8</span><span>Microservices</span><span>Azure Service Bus</span><span>Gateway</span><span>Stripe</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ShopMaster-Microservices"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 10. CraftIQ Inventory -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/CraftIQ.Inventory-Microservice">
+                        <img src="./images/craft.PNG" alt="CraftIQ Inventory Microservice">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">CraftIQ.Inventory-Microservice</h2>
+                        <span class="project-badge">Microservices</span>
+                    </div>
+                    <p class="project-desc">Microservice dédié à la gestion des stocks et de l'inventaire au sein de la plateforme logicielle industrielle CraftIQ.</p>
+                    <div class="project-tags">
+                        <span>C#</span><span>ASP.NET Core</span><span>Microservices</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/CraftIQ.Inventory-Microservice"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 11. CraftIQ Microservices -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/CraftIQ-microservices-">
+                        <img src="./images/craft-inventory.png" alt="CraftIQ Microservices SaaS">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">CraftIQ SaaS Microservices</h2>
+                        <span class="project-badge">SaaS</span>
+                    </div>
+                    <p class="project-desc">Plateforme SaaS de gestion industrielle basée sur des microservices ASP.NET Core : inventaire, planification de production et contrôle qualité.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET Core</span><span>Microservices</span><span>Manufacturing SaaS</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/CraftIQ-microservices-"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 12. Mediator CQRS & DDD -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Mediator.CQRS.Domain_Centric_Design">
+                        <img src="./images/CQRS.png" alt="Mediator CQRS Domain Centric Design">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Mediator CQRS &amp; DDD</h2>
+                        <span class="project-badge">Architecture</span>
+                    </div>
+                    <p class="project-desc">API CQRS dans une architecture Domain-Centric Design avec .NET 8, MediatR, pipeline de requêtes, séparation Application/Domain/Infrastructure, EF Core et xUnit.</p>
+                    <div class="project-tags">
+                        <span>.NET 8</span><span>CQRS</span><span>MediatR</span><span>DDD</span><span>xUnit</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Mediator.CQRS.Domain_Centric_Design"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 13. Calorie Count -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Calorie-Count-">
+                        <img src="./images/CallereCount.png" alt="Calorie Count API">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Calorie Count API (.NET 8)</h2>
+                        <span class="project-badge">Backend API</span>
+                    </div>
+                    <p class="project-desc">API REST .NET 8 / SQL Server en Clean Architecture &amp; Repository Pattern : suivi nutritionnel, fonctions T-SQL optimisées, import Excel et base de plats tunisiens traditionnels.</p>
+                    <div class="project-tags">
+                        <span>.NET 8</span><span>SQL Server</span><span>T-SQL</span><span>Clean Architecture</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Calorie-Count-"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 14. Full Stack .NET + Angular -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Full-Stack-Mini-project-.net-angular">
+                        <img src="./images/AngularHeroApp.png" alt="Full Stack .NET Angular Hero App">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Hero App (.NET 6 &amp; Angular)</h2>
+                        <span class="project-badge">Full-Stack</span>
+                    </div>
+                    <p class="project-desc">Application Full-Stack combinant une API ASP.NET 6 (EF Core Code First, BLL/DAL, Swagger, upload d'images) et un frontend Angular 14.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET 6</span><span>Angular 14</span><span>EF Core</span><span>TypeScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Full-Stack-Mini-project-.net-angular"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 15. Angular 16 Mini Project -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-banner">
+                    <i class="fa-brands fa-angular"></i>
+                    <span>Angular 16 Product Manager</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Angular 16 Mini Project</h2>
+                        <span class="project-badge">Frontend</span>
+                    </div>
+                    <p class="project-desc">Application Angular de gestion de produits exploitant la communication parent/enfant (<code>@Input</code> / <code>@Output</code>) et la consommation de services API.</p>
+                    <div class="project-tags">
+                        <span>Angular 16</span><span>TypeScript</span><span>REST Services</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Angular-16-Mini-Project"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 16. Charity Project Management APIs -->
+            <article class="project" data-category="dotnet-arch formation">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Charity-project-management-APIs-">
+                        <img src="./images/APIs.png" alt="Charity Project Management APIs">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Charity Management APIs</h2>
+                        <span class="project-badge">PFE Backend</span>
+                    </div>
+                    <p class="project-desc">Backend PFE en ASP.NET Core 6 Web API (architecture 3 couches, EF Core) avec gestion des rôles et BackgroundService automatisant la rotation trimestrielle des mandats.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET Core 6</span><span>BackgroundService</span><span>EF Core</span><span>Event Log</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Charity-project-management-APIs-"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 17. My Articles Website -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/My-articles-website-Project">
+                        <img src="./images/Articles.png" alt="My Articles Website Project">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">My Articles Website</h2>
+                        <span class="project-badge">.NET Core MVC</span>
+                    </div>
+                    <p class="project-desc">Plateforme de publication d'articles par catégorie sous ASP.NET Core 7 MVC &amp; Razor Pages (architecture Web/Core/Data) : inscription avec confirmation e-mail, profils et gestion admin.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET Core 7</span><span>Razor Pages</span><span>EF Core</span><span>SQL Server</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/My-articles-website-Project"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 18. Consuming Web API in ASP.NET MVC -->
+            <article class="project" data-category="dotnet-arch">
+                <div class="project-banner">
+                    <i class="fa-solid fa-plug"></i>
+                    <span>Consuming Web API in MVC</span>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Consuming Web API in ASP.NET MVC</h2>
+                        <span class="project-badge">.NET</span>
+                    </div>
+                    <p class="project-desc">Application ASP.NET MVC consommant des opérations CRUD d'une ASP.NET Web API testée sous Swagger et Postman.</p>
+                    <div class="project-tags">
+                        <span>ASP.NET Web API</span><span>ASP.NET MVC</span><span>Postman</span><span>Swagger</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Consuming-Web-API-in-ASP.NET-MVC"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 19. DVLD -->
+            <article class="project" data-category="fullstack-data">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Update-OF-Desktop-Dot-Net-Framework-Driving-License-Management.-100-.">
+                        <img src="./images/DVLD.jpeg" alt="Driving License Management Desktop App">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Driving License Management (DVLD)</h2>
+                        <span class="project-badge">Desktop N-Tier</span>
+                    </div>
+                    <p class="project-desc">Application Windows Forms .NET Framework complète (100%) en architecture N-Tier (UI / Business / Data) avec procédures stockées et vues SQL Server, User Controls et filtrage avancé.</p>
+                    <div class="project-tags">
+                        <span>C#</span><span>.NET Framework</span><span>WinForms</span><span>SQL Server</span><span>N-Tier</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Update-OF-Desktop-Dot-Net-Framework-Driving-License-Management.-100-."><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 20. Pizza C# -->
+            <article class="project" data-category="fundamentals">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Pizza-C-">
+                        <img src="./images/Pizza.png" alt="Windows Pizza Form C#">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Pizza Ordering App (C#)</h2>
+                        <span class="project-badge">WinForms</span>
+                    </div>
+                    <p class="project-desc">Application de commande de pizza en C# Windows Forms avec calcul dynamique des prix et personnalisation en temps réel.</p>
+                    <div class="project-tags">
+                        <span>C#</span><span>Windows Forms</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Pizza-C-"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 21. Tic-Tac-Toe -->
+            <article class="project" data-category="fundamentals">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Tic-Tac-Game">
+                        <img src="./images/TicTak.png" alt="Tic-Tac-Toe Game C#">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">Tic-Tac-Toe Game (C#)</h2>
+                        <span class="project-badge">WinForms</span>
+                    </div>
+                    <p class="project-desc">Jeu Tic-Tac-Toe en C# Windows Forms implémenté selon les principes de programmation fonctionnelle.</p>
+                    <div class="project-tags">
+                        <span>C#</span><span>Windows Forms</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Tic-Tac-Game"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 22. ATM C++ OOP -->
+            <article class="project" data-category="fundamentals">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ATM-C-OOP">
+                        <img src="./images/ATM.png" alt="ATM Bank C++ OOP">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">ATM Bank Simulator (C++ POO)</h2>
+                        <span class="project-badge">C++ OOP</span>
+                    </div>
+                    <p class="project-desc">Simulation console de DAB bancaire en C++ orienté objet : gestion clients, comptes, transactions, authentification et conversion de devises.</p>
+                    <div class="project-tags">
+                        <span>C++</span><span>POO</span><span>Console</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ATM-C-OOP"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 23. ATM C++ Functional -->
+            <article class="project" data-category="fundamentals">
+                <div class="project-thumb">
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ATM-">
+                        <img src="./images/ATM.png" alt="ATM Bank C++ Functional">
+                    </a>
+                </div>
+                <div class="project-body">
+                    <div class="project-header">
+                        <h2 class="project-title">ATM Bank Simulator (C++ Fonctionnel)</h2>
+                        <span class="project-badge">C++</span>
+                    </div>
+                    <p class="project-desc">Application console C++ en programmation fonctionnelle simulant un distributeur automatique avec persistance dans des fichiers texte.</p>
+                    <div class="project-tags">
+                        <span>C++</span><span>Programmation fonctionnelle</span>
+                    </div>
+                    <div class="project-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/ATM-"><i class="fa-brands fa-github"></i> GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
         </div>
-         <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/ShopMaster-">
-                <img src="./images/ShopMaster.PNG" alt="ShopMaster" />
-            </a>
-            <p>
-                ShopMaster
-                <a target="_blank" href="https://github.com/Oussama-souissi024/ShopMaster-"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/CraftIQ.Inventory-Microservice">
-                <img src="./images/craft.PNG" alt="CraftIQ.Inventory-Microservice" />
-            </a>
-            <p>
-                CraftIQ.Inventory-Microservice
-                <a target="_blank" href="https://github.com/Oussama-souissi024/CraftIQ.Inventory-Microservice"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/CraftIQ-microservices-">
-                <img src="./images/craft-inventory.png" alt="CraftIQ-microservices" />
-            </a>
-            <p>
-                CraftIQ-microservices
-                <a target="_blank" href="https://github.com/Oussama-souissi024/CraftIQ-microservices-"> => </a>
-            </p>
-        </div>        
-         <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Mediator.CQRS.Domain_Centric_Design">
-                <img src="./images/CQRS.png" alt="Mediator.CQRS.Domain_Centric_Design" />
-            </a>
-            <p>
-                Mediator CQRS Domain_Centric_Designe project
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Mediator.CQRS.Domain_Centric_Design"> => </a>
-            </p>
-        </div>
-         <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Calorie-Count-">
-                <img src="./images/CallereCount.png" alt="Calorie Count Project" />
-            </a>
-            <p>
-                Calorie Count project
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Calorie-Count-"> => </a>
-            </p>
-        </div>
-         <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Full-Stack-Mini-project-.net-angular">
-                <img src="./images/AngularHeroApp.png" alt="Mediator.CQRS.Domain_Centric_Design" />
-            </a>
-            <p>
-                Full-Stack-Mini-project-.net-angular
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Full-Stack-Mini-project-.net-angular"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Charity-project-management-APIs-">
-                <img src="./images/APIs.png" alt="Charity Project Management APIs" />
-            </a>
-            <p>
-                Charity-project-management-APIs
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Charity-project-management-APIs-"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/My-articles-website-Project">
-                <img src="./images/Articles.png" alt="Articles Website Project" />
-            </a>
-            <p>
-                My articles website Project: User Name: 11181982 Password: 60-dayfreetrial <br/>
-                Admin : oussama.souissi024@gmail.com <br/>  pass: Oussama024* <br/>
-                <a target="_blank" href="https://github.com/Oussama-souissi024/My-articles-website-Project"> github Code => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Update-OF-Desktop-Dot-Net-Framework-Driving-License-Management.-100-.">
-                <img src="./images/DVLD.jpeg" alt="Driving License Management Project" />
-            </a>
-            <p>
-                Desktop C# Dot Net Framework Driving License Management project
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Update-OF-Desktop-Dot-Net-Framework-Driving-License-Management.-100-."> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Pizza-C-">
-                <img src="./images/Pizza.png" alt="Windows Pizza Form C#" />
-            </a>
-            <p>
-                Windows Pizza Form C#
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Pizza-C-"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/Tic-Tac-Game">
-                <img src="./images/TicTak.png" alt="Tic-Tac-Toe Game C#" />
-            </a>
-            <p>
-                Tic-Tac-Toe Game C#
-                <a target="_blank" href="https://github.com/Oussama-souissi024/Tic-Tac-Game"> => </a>
-            </p>
-        </div>
-        
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/ATM-C-OOP">
-                <img src="./images/ATM.png" alt="ATM Bank C++ OOP Console Project" />
-            </a>
-            <p>
-                ATM Bank C++ OOP Console Project
-                <a target="_blank" href="https://github.com/Oussama-souissi024/ATM-C-OOP"> => </a>
-            </p>
-        </div>
-        <div class="project">
-            <a target="_blank" href="https://github.com/Oussama-souissi024/ATM-">
-                <img src="./images/ATM.png" alt="ATM Bank C++ Functional Programming Console Project" />
-            </a>
-            <p>
-                ATM Bank C++ functional programming Console Project
-                <a target="_blank" href="https://github.com/Oussama-souissi024/ATM-"> => </a>
-            </p>
-        </div>
-        
-    </div>
-    <div class="footer">
-        <p>Special and heartfelt thanks to my teacher: Mohammed Abu-Hadhoud 
-            <a target="_blank" class="linkedin" href="https://www.linkedin.com/in/abuhadhoud/">LinkedIn</a>
+    </main>
+
+    <footer class="footer">
+        <p>Special and heartfelt thanks to my teacher: Mohammed Abu-Hadhoud
+            <a target="_blank" rel="noopener noreferrer" class="linkedin" href="https://www.linkedin.com/in/abuhadhoud/">LinkedIn</a>
         </p>
-    </div>
-    
+        <p>&copy; 2026 Oussama Souissi — <a class="linkedin" target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024">Tous les dépôts sur GitHub</a></p>
+    </footer>
+
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project');
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                const category = btn.dataset.filter;
+
+                projectCards.forEach((card) => {
+                    const categories = (card.dataset.category || '').split(' ');
+                    if (category === 'all' || categories.includes(category)) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>

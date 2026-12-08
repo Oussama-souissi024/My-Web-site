@@ -1,267 +1,402 @@
-<html>
-    <head>
-        <title>My Web Site</title>
-        <link rel="stylesheet" href="CSS/style.css">
-        <link rel="stylesheet" href="CSS/timeline.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <div>
-            <ul class="ul-menu">
-                <li class="li-menu"><a class="a-menu" href="index.html">CV</a></li>
-                <li class="li-menu"><a class="a-menu" href="projects.html">Projects</a></li>
-                <p  class="title-menu">Oussama Souissi</p>
-            </ul>
-        </div>
-        <div id = row1 class="row">
-            <div class="column">
-                <h1>Hello</h1>
-                <img src="images/Profile.jpg" class="EditImages"/>
-                <p>brief about me</p>
-                <div>
-                    <a target="_blank" href="https://www.facebook.com/dj.samo2009/"><img src="images/icon-facebook.png" class="social"/></a>
-                    <a target="_blank" href="https://www.linkedin.com/in/oussama-souissi-289844ba/"><img src="images/icon-linkedin.png" class="social"/></a>
-                    <a target="_blank" href="https://github.com/Oussama-souissi024"><img src="images/icon-github.png" class="social"/></a>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oussama Souissi — Ingénieur Logiciel Full-Stack & IA | Formateur .NET (CNFCPP)</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/timeline.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <ul class="ul-menu">
+            <div class="nav-links">
+                <li class="li-menu"><a class="a-menu active" href="index.html">CV & Profil</a></li>
+                <li class="li-menu"><a class="a-menu" href="projects.html">Projets</a></li>
+                <li class="li-menu"><a class="a-menu" href="#competences">Compétences</a></li>
+                <li class="li-menu"><a class="a-menu" href="#experiences">Expériences</a></li>
+                <li class="li-menu"><a class="a-menu" href="#formations">Formations</a></li>
+            </div>
+            <p class="title-menu">Oussama Souissi <span>Full-Stack & IA</span></p>
+        </ul>
+    </header>
+
+    <main class="page-wrapper">
+        <!-- HERO / PROFIL + COMPÉTENCES -->
+        <section class="hero-grid" id="competences">
+            <div class="card profile-card">
+                <img src="images/Profile.jpg" alt="Photo de profil d'Oussama Souissi" class="EditImages">
+                <h1 class="profile-name">Oussama Souissi</h1>
+                <p class="profile-role">Cofondateur de HOIntelligence (Makelty &amp; TNFood) · Ingénieur Logiciel Full-Stack &amp; IA</p>
+                <p class="profile-tagline">.NET · React / Next.js · React Native · .NET MAUI · LLM · RAG · Agents IA · Formateur agréé par l’État (CNFCPP)</p>
+
+                <div class="badges-row">
+                    <span class="status-badge"><i class="fa-solid fa-certificate"></i> Formateur Agréé CNFCPP</span>
+                    <span class="status-badge"><i class="fa-solid fa-rocket"></i> Pré-Label Startup Tunisia (Makelty)</span>
+                    <span class="status-badge"><i class="fa-brands fa-github"></i> 34 dépôts GitHub</span>
+                </div>
+
+                <div class="about-box">
+                    <p><strong>Ingénieur Logiciel Full-Stack &amp; Formateur Agréé par l'État (CNFCPP)</strong>, je conçois des écosystèmes applicatifs complets, du Web au Mobile. Passionné par l'architecture logicielle et l'innovation, je transforme des idées complexes en produits scalables, performants et orientés utilisateur.</p>
+                    <p>En tant que <strong>CTO &amp; Co-fondateur</strong> au sein de <strong>HOIntelligence</strong>, je pilote la stratégie technologique et le développement de <strong>Makelty</strong> (écosystème HealthTech/FoodTech propulsé par des agents IA RAG) et <strong>TNFood</strong> (plateforme SaaS multitenant pour la restauration).</p>
+                    <p>J'accompagne également les entreprises et développeurs via des formations avancées (.NET 8, Clean Architecture, SOLID) et l'encadrement technique de Projets de Fin d'Études (Licence &amp; Ingénierie).</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-item"><i class="fa-solid fa-location-dot"></i> La Manouba, Tunisie</div>
+                    <div class="contact-item"><i class="fa-solid fa-phone"></i> <a href="tel:+21623013879">+216 23 013 879</a></div>
+                    <div class="contact-item"><i class="fa-solid fa-envelope"></i> <a href="mailto:oussama.souissi024@gmail.com">oussama.souissi024@gmail.com</a></div>
+                    <div class="contact-item"><i class="fa-solid fa-building"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/hointelligence/">HOIntelligence</a></div>
+                </div>
+
+                <div class="social-links">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/oussama-souissi-289844ba/" title="LinkedIn"><img src="images/icon-linkedin.png" alt="LinkedIn" class="social"></a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024" title="GitHub"><img src="images/icon-github.png" alt="GitHub" class="social"></a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/dj.samo2009/" title="Facebook"><img src="images/icon-facebook.png" alt="Facebook" class="social"></a>
+                    <a class="cta-btn" href="projects.html"><i class="fa-solid fa-diagram-project"></i> Voir les projets (23+)</a>
                 </div>
             </div>
-            <div class="column">
-                <h1>My Skills</h1>
-                <div id="Skill 1" class="row">
-                    <div class="left">C++</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="cPlusPlus"></span>
-                            </span>
-                        </li>
-                    </div>
+
+            <div class="card skills-card">
+                <h2><i class="fa-solid fa-layer-group"></i> Compétences &amp; Stack Technique</h2>
+
+                <div class="skill-bar-item">
+                    <span class="skill-label">C# / .NET 8 &amp; 9</span>
+                    <span class="main-bar"><span class="bar-92"></span></span>
+                    <span class="skill-pct">92%</span>
                 </div>
-                <div id="Skill 2" class="row">
-                    <div class="left">C#</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="csharp"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">ASP.NET Core (API / MVC)</span>
+                    <span class="main-bar"><span class="bar-90"></span></span>
+                    <span class="skill-pct">90%</span>
                 </div>
-                <div id="Skill 4" class="row">
-                    <div class="left">VB</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="VB"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">EF Core &amp; Clean Arch.</span>
+                    <span class="main-bar"><span class="bar-88"></span></span>
+                    <span class="skill-pct">88%</span>
                 </div>
-                <div id="Skill 14" class="row">
-                    <div class="left">Blazor</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="Blazor"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">TypeScript / Next.js</span>
+                    <span class="main-bar"><span class="bar-85"></span></span>
+                    <span class="skill-pct">85%</span>
                 </div>
-                <div id="Skill 14" class="row">
-                    <div class="left">Angular</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="Angular"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">React / React Native</span>
+                    <span class="main-bar"><span class="bar-85"></span></span>
+                    <span class="skill-pct">85%</span>
                 </div>
-                <div id="Skill 3" class="row">
-                    <div class="left">.NET Framework</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="dot-net-framework"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">SQL Server / PostgreSQL</span>
+                    <span class="main-bar"><span class="bar-85"></span></span>
+                    <span class="skill-pct">85%</span>
                 </div>
-                <div id="Skill 4" class="row">
-                    <div class="left">.NET Core</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="NET-Core"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">.NET MAUI / Mobile</span>
+                    <span class="main-bar"><span class="bar-80"></span></span>
+                    <span class="skill-pct">80%</span>
                 </div>
-                <div id="Skill 4" class="row">
-                    <div class="left">Docker</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="Docker"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">IA (LLM / RAG / Agents)</span>
+                    <span class="main-bar"><span class="bar-80"></span></span>
+                    <span class="skill-pct">80%</span>
                 </div>
-                <div id="Skill 4" class="row">
-                    <div class="left">SQL Server</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="SQL"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">Docker / Azure / CI-CD</span>
+                    <span class="main-bar"><span class="bar-75"></span></span>
+                    <span class="skill-pct">75%</span>
                 </div>
-                <div id="Skill 6" class="row">
-                    <div class="left">TSQL</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="TSQL"></span>
-                            </span>
-                        </li>
-                    </div>
+                <div class="skill-bar-item">
+                    <span class="skill-label">C++ / Angular / Rust</span>
+                    <span class="main-bar"><span class="bar-75"></span></span>
+                    <span class="skill-pct">75%</span>
                 </div>
-                <div id="Skill 6" class="row">
-                    <div class="left">ADO.NET</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="ADO-dot-NET"></span>
-                            </span>
-                        </li>
+
+                <div class="tech-groups">
+                    <div class="tech-group">
+                        <h4>Backend &amp; Architecture</h4>
+                        <div class="tag-list">
+                            <span class="tag highlight">C# / .NET 8 &amp; 9</span>
+                            <span class="tag highlight">ASP.NET Core MVC &amp; Web API</span>
+                            <span class="tag">NestJS / Node.js</span>
+                            <span class="tag">Rust (Tauri v2)</span>
+                            <span class="tag">Clean Architecture</span>
+                            <span class="tag">CQRS / MediatR</span>
+                            <span class="tag">DDD</span>
+                            <span class="tag">Microservices</span>
+                            <span class="tag">Repository Pattern</span>
+                            <span class="tag">SOLID</span>
+                            <span class="tag">JWT / Identity</span>
+                            <span class="tag">ADO.NET</span>
+                            <span class="tag">VB.NET</span>
+                        </div>
                     </div>
-                </div>
-                <div id="Skill 7" class="row">
-                    <div class="left">Entity Framework</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="Entity-Framework"></span>
-                            </span>
-                        </li>
+                    <div class="tech-group">
+                        <h4>Frontend &amp; Mobile</h4>
+                        <div class="tag-list">
+                            <span class="tag highlight">TypeScript</span>
+                            <span class="tag highlight">React.js / Next.js (15/16)</span>
+                            <span class="tag highlight">React Native (Expo)</span>
+                            <span class="tag highlight">.NET MAUI</span>
+                            <span class="tag">Tailwind CSS / Shadcn/UI</span>
+                            <span class="tag">Angular</span>
+                            <span class="tag">Blazor / Razor</span>
+                            <span class="tag">HTML5 / CSS3 / Bootstrap</span>
+                        </div>
                     </div>
-                </div>
-                <div id="Skill 8" class="row">
-                    <div class="left">ASP.NET MVC</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="mvc"></span>
-                            </span>
-                        </li>
-                    </div>
-                </div>
-                <div id="Skill 12" class="row">
-                    <div class="left">ASP.NET Web API</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="api"></span>
-                            </span>
-                        </li>
-                    </div>
-                </div>
-                <div id="Skill 13" class="row">
-                    <div class="left">Postman API</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="postman"></span>
-                            </span>
-                        </li>
-                    </div>
-                </div>
-                <div id="Skill 9" class="row">
-                    <div class="left">HTML5</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="HTML5"></span>
-                            </span>
-                        </li>
-                    </div>
-                </div>
-                <div id="Skill 10" class="row">
-                    <div class="left">CSS3</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="CSS3"></span>
-                            </span>
-                        </li>
-                    </div>
-                </div>
-                <div id="Skill 14" class="row">
-                    <div class="left">GitHub</div>
-                    <div class="right">
-                        <li>
-                            <span class="main-bar">
-                                <span class="gihub"></span>
-                            </span>
-                        </li>
+                    <div class="tech-group">
+                        <h4>Données, Cloud &amp; IA</h4>
+                        <div class="tag-list">
+                            <span class="tag highlight">PostgreSQL / Supabase (RLS)</span>
+                            <span class="tag highlight">SQL Server / T-SQL</span>
+                            <span class="tag highlight">Architecture RAG &amp; Embeddings</span>
+                            <span class="tag highlight">Agents IA / OpenAI API</span>
+                            <span class="tag">SQLite (Offline-first)</span>
+                            <span class="tag">Convex</span>
+                            <span class="tag">Docker / Azure DevOps / Service Bus</span>
+                            <span class="tag">Stripe / Clerk / Zod</span>
+                            <span class="tag">Swagger / Postman / xUnit</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <hr/>
-        <h1 style="text-align: center;">My experiences</h1>
-        <div class="timeline">
-            <div class="container left-timeline">
-              <div class="content">
-                <h2>2018</h2>
-                <h3>3 / 4  =>  24 / 6</h3>
-                <p>F&B (food and beverage) waiter</p>
-                <p>MÖVENPICK HOTEL DU LAC TUNIS<a target="_blank" href="https://movenpick.accor.com/en/africa/tunisia/tunis/hotel-du-lac-tunis.html"> =></a></p>
-              </div>
-            </div>
-            <div class="container right-timeline">
-              <div class="content">
-                <h2>2019</h2>
-                <p>Customer advisor, Cashier, Storekeeper</p>
-                <p>Mytek <a target="_blank" href="https://www.mytek.tn/">=></a> </p>     
-              </div>
-            </div>
+        </section>
+
+        <!-- EXPÉRIENCES PROFESSIONNELLES -->
+        <h2 class="section-heading" id="experiences">Expériences Professionnelles</h2>
+        <p class="section-subtitle">De l'entrepreneuriat Tech &amp; IA à la formation certifiée CNFCPP et à l'encadrement industriel</p>
+
+        <section class="timeline">
             <div class="container left-timeline">
                 <div class="content">
-                  <h2>2020</h2>
-                  <h3>3 / 2  =>  25 / 5</h3>
-                  <p>paramedical Storekeeper</p>
-                  <p>COTUPHA<a target="_blank" href="https://www.cotupha.com/en/"> =></a></p>     
+                    <span class="exp-date">Sept. 2026 – Présent</span>
+                    <h2>Co-fondateur — HOIntelligence</h2>
+                    <h3>La Manouba, Tunisie · Temps plein</h3>
+                    <ul>
+                        <li>Co-fondation et direction technique du studio technologique chapeautant <strong>Makelty</strong> (HealthTech) et <strong>TNFood</strong> (FoodTech).</li>
+                        <li>Définition de la stack globale (TypeScript, Next.js, React Native, cloud et bases temps réel) et pilotage de la feuille de route technologique.</li>
+                        <li>Supervision produit &amp; ingénierie de bout en bout jusqu'à la mise en production continue.</li>
+                    </ul>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/hointelligence/">Page LinkedIn HOIntelligence &rarr;</a>
+                    </div>
                 </div>
             </div>
+
             <div class="container right-timeline">
                 <div class="content">
-                  <h2>2020</h2>
-                  <p>Various works</p>  
-                  <p> construction worker,  painter,  waiter in a coffee shop,  percussionist in a music band </p>
+                    <span class="exp-date">Janv. 2025 – Présent (CTO depuis 2026)</span>
+                    <h2>CTO &amp; Co-fondateur — Makelty</h2>
+                    <h3>Startup FoodTech / HealthTech · Pré-Label Startup Tunisia</h3>
+                    <ul>
+                        <li>Conception de l'écosystème <strong>Makelty</strong> (ex-<em>Lift &amp; Eat</em>) en monorepo TypeScript : application mobile <strong>React Native</strong> (iOS/Android) et dashboard web <strong>Next.js</strong> pour nutritionnistes.</li>
+                        <li>Intégration de <strong>2 agents IA nutritionnels</strong> (RAG &amp; Embeddings) et d'une base de +500 plats tunisiens traditionnels.</li>
+                        <li>Architecture propre avec authentification <strong>Clerk</strong>, validation <strong>Zod</strong>, préparation du dossier Startup Act et stratégie produit.</li>
+                    </ul>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://makelty.tn/">Site Makelty &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://dashboard.makelty.tn/">Dashboard &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat&hl=en">Play Store &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Makelty-architecture-case-study">Case Study GitHub &rarr;</a>
+                    </div>
                 </div>
             </div>
+
             <div class="container left-timeline">
                 <div class="content">
-                  <h2>2021</h2>                 
-                  <p>showroom manager</p>
-                  <p>Tdiscount<a target="_blank" href="https://tdiscount.tn/"> =></a></p>     
+                    <span class="exp-date">Sept. 2026 – Présent</span>
+                    <h2>Co-fondateur principal — TNFood (HOIntelligence)</h2>
+                    <h3>Plateforme SaaS de digitalisation pour la restauration</h3>
+                    <ul>
+                        <li>Développement d'une plateforme web <strong>Next.js / TypeScript / NestJS</strong> multitenant en production, adoptée par un premier client réel : <strong>Puzzle Restaurant</strong>.</li>
+                        <li>Isolation native des données par établissement via <strong>Row-Level Security (RLS)</strong> sur PostgreSQL / Supabase.</li>
+                        <li>Gestion des commandes, menus, caisse POS, paiements (<strong>Stripe</strong>, tickets restaurant) et supervision multi-établissements.</li>
+                    </ul>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://tnfood.tn/">Site TNFood &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://tnfood.tn/puzzle">Instance Puzzle &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Tnfood-architecture-case-study">Case Study GitHub &rarr;</a>
+                    </div>
                 </div>
             </div>
+
             <div class="container right-timeline">
                 <div class="content">
-                  <h2>2022 ... </h2>                 
-                  <p>I am retraining for development, which corresponds to my field of university training. Basically, I'm a developer</p> 
+                    <span class="exp-date">Sept. 2025 – Oct. 2025</span>
+                    <h2>Ingénieur Logiciel (Bénévole) — Association Coranique Aicha</h2>
+                    <h3>Application Desktop Offline-first · Collaboration avec Hamdi Jouini</h3>
+                    <ul>
+                        <li>Conception d'un backend natif haute performance avec <strong>Rust &amp; Tauri v2</strong>.</li>
+                        <li>Interface moderne en <strong>React, TypeScript, Tailwind CSS et Shadcn/UI</strong>.</li>
+                        <li>Persistance locale sécurisée <strong>SQLite Offline-first</strong> (dossiers des élèves, suivi financier, facturation et dons).</li>
+                    </ul>
                 </div>
             </div>
+
+            <div class="container left-timeline">
+                <div class="content">
+                    <span class="exp-date">Févr. 2024 – Présent</span>
+                    <h2>Formateur .NET Core &amp; Évaluateur Technique — Freelance</h2>
+                    <h3>Formateur Agréé par l'État (CNFCPP depuis mai 2026) · Hybride</h3>
+                    <ul>
+                        <li>Animation de formations avancées <strong>ASP.NET Core 8</strong> sur projet e-commerce réel (35h + extension 15h API REST/JWT) : Clean Architecture, EF Core, Identity, Stripe, AutoMapper, tests xUnit, Docker &amp; Azure.</li>
+                        <li>Évaluation technique de projets, audits de performance, revue de code selon les principes SOLID et Clean Code.</li>
+                    </ul>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Formation-Ecommerce">Repo Formation &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/PrsentationProjetFormation">Présentation Programme &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container right-timeline">
+                <div class="content">
+                    <span class="exp-date">Mai 2022 – Présent</span>
+                    <h2>Ingénieur Mentor &amp; Encadreur PFE (Licence &amp; Ingénierie)</h2>
+                    <h3>Freelance · +20 projets encadrés</h3>
+                    <ul>
+                        <li>Accompagnement complet (analyse, architecture, développement, rapport et soutenance) sur .NET Core, .NET MAUI, Angular et Microservices.</li>
+                        <li><strong>Projet phare (mars – août 2026) :</strong> Encadrement technique de <strong>LEONI RFID</strong> (.NET MAUI 9, Zebra MC3300x, Supabase), déployé en production chez <strong>LEONI Wiring Systems</strong> (Sousse).</li>
+                    </ul>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/LeoniRFID">LeoniRFID &rarr;</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Oussama-souissi024/Leoni-Rfid-Scan-V2">Leoni-Rfid-Scan-V2 &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container left-timeline">
+                <div class="content">
+                    <span class="exp-date">2021 – 2022</span>
+                    <h2>Responsable Showroom — TDiscount</h2>
+                    <h3>Secteur informatique · Gestion d'équipe &amp; relation client</h3>
+                    <p>Pilotage d'équipe, conseil technique et vulgarisation auprès des clients avant la reprise à temps plein de l'ingénierie logicielle.</p>
+                    <div class="exp-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://tdiscount.tn/">tdiscount.tn &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container right-timeline">
+                <div class="content">
+                    <span class="exp-date">2018 – 2020</span>
+                    <h2>Expériences antérieures en entreprise</h2>
+                    <h3>COTUPHA (2020) · Mytek (2019) · Mövenpick Hotel du Lac Tunis (2018)</h3>
+                    <ul>
+                        <li><strong>2020 :</strong> Magasinier paramédical chez <a style="color:#fde68a;" target="_blank" rel="noopener noreferrer" href="https://www.cotupha.com/en/">COTUPHA</a> et expériences polyvalentes de terrain.</li>
+                        <li><strong>2019 :</strong> Conseiller client, caissier et magasinier chez <a style="color:#fde68a;" target="_blank" rel="noopener noreferrer" href="https://www.mytek.tn/">Mytek</a>.</li>
+                        <li><strong>2018 :</strong> Serveur F&amp;B au <a style="color:#fde68a;" target="_blank" rel="noopener noreferrer" href="https://movenpick.accor.com/en/africa/tunisia/tunis/hotel-du-lac-tunis.html">Mövenpick Hotel du Lac Tunis</a>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMATION & CERTIFICATIONS -->
+        <h2 class="section-heading" id="formations">Formation &amp; Certifications</h2>
+        <p class="section-subtitle">Parcours académique et 19 licences &amp; certifications vérifiées sur LinkedIn</p>
+
+        <section class="edu-cert-grid">
+            <div class="card">
+                <h3 style="margin-bottom: 14px; color: var(--bg-darker);"><i class="fa-solid fa-graduation-cap" style="color: var(--primary);"></i> Formation Académique</h3>
+                <div class="edu-item">
+                    <div class="cert-title">Diplôme National de Licence Appliquée en Développement des Systèmes d'Information</div>
+                    <div class="cert-meta"><strong>ISET Radès</strong> (Higher Institute of Technological Studies of Rades) · sept. 2012 – juin 2017</div>
+                </div>
+                <div class="edu-item">
+                    <div class="cert-title">Stages &amp; Projets Académiques</div>
+                    <div class="cert-meta">La Poste Tunisienne (2017) · UBCI — Projet de fin d'études (2015) · Ministère de l'Intérieur Tunisien (2013)</div>
+                </div>
+                <div class="edu-item">
+                    <div class="cert-title">Certifications Professionnelles Complémentaires</div>
+                    <div class="cert-meta">Entrepreneuriat ANETI (mars 2022) · Compétence professionnelle en réparation de téléphones mobiles (déc. 2022)</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 14px; color: var(--bg-darker);"><i class="fa-solid fa-award" style="color: var(--primary);"></i> Licences &amp; Certifications Techniques</h3>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <div class="cert-title">Formateur Agréé par l'État</div>
+                        <div class="cert-meta">CNFCPP · mai 2026 (.NET Core, .NET MAUI, React.js)</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Healthcare IT Forum 2026</div>
+                        <div class="cert-meta">Ministère de la Santé Publique · mai 2026 (HealthTech &amp; Stratégie IT)</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Formation Technique : React JS &amp; PrestaShop</div>
+                        <div class="cert-meta">Ecocode · oct. 2025</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Accompagnement Technique : .NET &amp; ASP.NET Core</div>
+                        <div class="cert-meta">Prestacode · juil. 2025</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Introduction à la certification PMP avec l'IA</div>
+                        <div class="cert-meta">Creativity House · juil. 2025</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">ASP.NET for Experienced Developers</div>
+                        <div class="cert-meta">Board Infinity / Coursera · nov. 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/LCCZAHFNE89H">Vérifier &rarr;</a></div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Microservices and Deployment by using ASP.NET</div>
+                        <div class="cert-meta">Board Infinity / Coursera · nov. 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/verify/EJ1K4WKAL2T2">Vérifier &rarr;</a></div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Backend Development using ASP.Net</div>
+                        <div class="cert-meta">Board Infinity / Coursera · mars 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/verify/PVG96JTGS2LY">Vérifier &rarr;</a></div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Introduction to Databases</div>
+                        <div class="cert-meta">Meta / Coursera · mars 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/verify/XA6WRR6LBJ8S">Vérifier &rarr;</a></div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">Introduction to OOP in C++</div>
+                        <div class="cert-meta">University of London / Coursera · févr. 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/certificate/THMQV57J859A">Vérifier &rarr;</a></div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-title">.NET Full Stack Foundation &amp; C# for .NET Developers</div>
+                        <div class="cert-meta">Board Infinity / Coursera · janv.–févr. 2024 <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/verify/XZ2WZWXPA2VP">Vérifier &rarr;</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECOMMANDATIONS LINKEDIN -->
+        <h2 class="section-heading">Recommandations LinkedIn</h2>
+        <p class="section-subtitle">11 recommandations reçues de la part d'apprenants, ingénieurs logiciels et collaborateurs</p>
+
+        <section class="reco-grid">
+            <div class="reco-card">
+                <p class="reco-quote">Formation intensive de 50h en .NET Core MVC E-commerce couvrant Clean Architecture, DDD, Stripe et SMTP.</p>
+                <div class="reco-author">Yosra Bghouri</div>
+                <div class="reco-role">Ingénieure en développement logiciel (Angular | .NET) · juil. 2025</div>
+            </div>
+            <div class="reco-card">
+                <p class="reco-quote">Recommandations sur l'accompagnement technique en ASP.NET Core, Clean Architecture et montée en compétences Full-Stack .NET.</p>
+                <div class="reco-author">Fatma Gharouel · Rabeb Abida · Hbiba Tounsi · Safoine Rejeb</div>
+                <div class="reco-role">Ingénieurs Logiciels &amp; QA · janv. – févr. 2026</div>
+            </div>
+            <div class="reco-card">
+                <p class="reco-quote">Mentorat et collaboration technique appréciés par des développeurs en poste et anciens pairs.</p>
+                <div class="reco-author">Mohamed Ben Kaddour · Slim Ben Romdhane · Ahmed Missaoui</div>
+                <div class="reco-role">Développeurs Full-Stack &amp; .NET · 2024 – 2026</div>
+            </div>
+        </section>
+        <div style="text-align:center; margin-top:18px;">
+            <a class="cta-btn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/oussama-souissi-289844ba/details/recommendations/"><i class="fa-brands fa-linkedin"></i> Lire les 11 recommandations sur LinkedIn</a>
         </div>
-        <div class="footer">
-            <p>Special and heartfelt thanks to my teacher: Mohammed Abu-Hadhoud 
-                <a target="_blank" class="linkedin" href="https://www.linkedin.com/in/abuhadhoud/">LinkedIn</a>
-            </p>
-        </div>
-        
-    </body>
+    </main>
+
+    <footer class="footer">
+        <p>Special and heartfelt thanks to my teacher: Mohammed Abu-Hadhoud
+            <a target="_blank" rel="noopener noreferrer" class="linkedin" href="https://www.linkedin.com/in/abuhadhoud/">LinkedIn</a>
+        </p>
+        <p>&copy; 2026 Oussama Souissi — Portfolio synchronisé avec LinkedIn &amp; GitHub</p>
+    </footer>
+</body>
 </html>
